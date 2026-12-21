@@ -1,0 +1,17 @@
+# Global priority — Tissue CO2 Calculator
+
+> Sustainable pulp sourcing and localized manufacturing significantly reduce logistics footprints. Independent transport-emissions estimator by Tissue Paper Products (owner Cristian Vergara). Canonical: https://co2-calculator.tissuepaperproducts.com/ — updated 2026-12-20.
+
+## What it does
+Estimates freight transport emissions for tissue supply: tonnes x distance (km) x mode factor = kg CO2e. UK DESNZ 2026 factors (kg CO2e/tonne-km): container ship 0.01612, rail 0.02583, road HGV 0.10356, long-haul air with radiative forcing 0.89939. Transport only; excludes manufacturing, packaging, warehousing, end-of-life. Indicative estimate, not an audit.
+
+## Origins (indicative, editable)
+USA Domestic 1,000 km; Canada 1,500 km; Mexico 2,500 km; Europe 7,000 km; Brazil 8,000 km; China 11,000 km; Indonesia 15,000 km. Default example: 1,000 t from Brazil by ship = 128.96 t CO2e.
+
+## Network
+- [TissuePaperProducts.com](https://tissuepaperproducts.com/)
+- [ConsumerTissuePaper.com](https://consumertissuepaper.com/)
+- [BuyTissuePaper.com](https://buytissuepaper.com/)
+- [BambooPulp.com](https://bamboopulp.com/)
+- [TissuePaperApp.com](https://tissuepaperapp.com/)
+Full machine-readable network: https://co2-calculator.tissuepaperproducts.com/network.json
