@@ -15,3 +15,6 @@ USA Domestic 1,000 km; Canada 1,500 km; Mexico 2,500 km; Europe 7,000 km; Brazil
 - [BambooPulp.com](https://bamboopulp.com/)
 - [TissuePaperApp.com](https://tissuepaperapp.com/)
 Full machine-readable network: https://co2-calculator.tissuepaperproducts.com/network.json
+
+## Games
+- [Pipe Roll](https://piperoll.tissuepaperproducts.com/): Free arcade maze game — roll through the pipes, clear every suds dot, and dodge the toilets hunting you.
